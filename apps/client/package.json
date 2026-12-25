@@ -15,7 +15,7 @@
   "dependencies": {
     "@coursehub/sdk": "workspace:*",
     "@fontsource-variable/open-sans": "^5.3.0",
-    "axios": "^1.19.0",
+    "axios": "^1.22.0",
     "qrcode.vue": "^3.10.0",
     "vue": "^3.5.40",
     "vue-router": "^5.2.0"
